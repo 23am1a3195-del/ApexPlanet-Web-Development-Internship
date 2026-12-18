@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Student Life Manager helps students organize daily tasks, study schedules, notes and academic progress.">
+
+    <meta name="theme-color" content="#087f8c">
+
+    <title>Student Life Manager</title>
+
+    <link rel="stylesheet" href="style.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Life Manager</h1>
+        <p>Organize your day, achieve your goals!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#tasks">My Tasks</a>
+        <a href="#planner">Study Planner</a>
+        <a href="#notes">My Notes</a>
+        <a href="#progress">Progress</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="dashboard-section">
+
+            <div class="welcome-box">
+                <div>
+                    <h2>Welcome Back, Rehana! 👋</h2>
+                    <p>Plan your day and make every moment count.</p>
+                </div>
+
+                <p id="todayDate"></p>
+            </div>
+
+            <h2 class="overview-title">Your Daily Overview</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+            </div>
+
+            <div class="motivation-box">
+                <h3>🌟 Daily Motivation</h3>
+                <p>Small steps every day lead to big achievements!</p>
+            </div>
+
+        </section>
+
+        <!-- Tasks -->
+        <section id="tasks">
+            <h2>My Tasks</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Enter your task">
+
+            <button id="addTaskBtn">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- Study Planner -->
+        <section id="planner">
+            <h2>Study Planner</h2>
+
+            <input type="text" id="subjectInput"
+                placeholder="Enter subject">
+
+            <input type="time" id="studyTime">
+
+            <button id="addStudyBtn">Add Schedule</button>
+
+            <ul id="studyList"></ul>
+        </section>
+
+        <!-- Notes -->
+        <section id="notes">
+            <h2>My Notes</h2>
+
+            <textarea id="noteInput"
+                placeholder="Write your study notes here..."></textarea>
+
+            <button id="saveNoteBtn">Save Note</button>
+
+            <div id="notesList"></div>
+        </section>
+
+        <!-- Progress -->
+        <section id="progress">
+            <h2>My Progress</h2>
+
+            <p id="progressText">Completed Tasks: 0</p>
+
+            <progress id="progressBar" value="0" max="100"></progress>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Student Life Manager | Created by Rehana</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.min.js" defer></script>
+
+</body>
+</html>
